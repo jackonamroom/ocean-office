@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>하멜과 채바다 — 파도를 타며 하나로 잇다</title>
+<meta name="description" content="1653년 제주 대정읍 신도리 도구리알 해안에 표착한 헨드릭 하멜과, 테우를 타고 바다를 건넌 고대해양탐험가 채바다. 채바다가 세운 하멜 위령비와 남방큰돌고래 무리가 있는 도구리알에서 더 넓은 바다로 잇는 이야기." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="하멜과 채바다 — 파도를 타며 하나로 잇다" />
+<meta property="og:description" content="성산일출봉에서 대정읍 신도리 도구리알까지. 푸른 제주 바다를 배경으로 1653년 하멜과 1996년 채바다의 길을 하나로 잇는 이야기." />
+<meta property="og:image" content="https://jackonamroom.github.io/ocean-office/hamel/assets/hero-seongsan-dogurial.jpg" />
+<meta property="og:url" content="https://jackonamroom.github.io/ocean-office/hamel/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="하멜과 채바다 — 파도를 타며 하나로 잇다" />
+<meta name="twitter:description" content="성산일출봉에서 대정읍 신도리 도구리알까지. 푸른 제주 바다를 배경으로 두 항해를 잇는 이야기." />
+<meta name="twitter:image" content="https://jackonamroom.github.io/ocean-office/hamel/assets/hero-seongsan-dogurial.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b2233; --sea:#075e75; --sea2:#0a7d96; --foam:#eef7f7; --paper:#fbfdfd;
+  --sun:#e8641b; --sun2:#f59b23; --line:#d7e6e8; --muted:#55707d; --card:#ffffff;
+  --serif:"Noto Serif KR",serif; --sans:"Noto Sans KR",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--ink:#e8f2f4;--sea:#3fb3c9;--sea2:#57c7da;--foam:#0d2b3a;--paper:#081a26;--line:#1d3d4e;--muted:#9db8c2;--card:#0d2838;}
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.75;word-break:keep-all;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+img{display:block;max-width:100%}
+a{color:var(--sea)}
+button{font-family:inherit;cursor:pointer;min-height:44px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);line-height:1.25;margin:0}
+.eyebrow{font-size:.82rem;font-weight:900;letter-spacing:.14em;color:var(--sun);text-transform:uppercase;margin:0 0 10px}
+.lede{font-size:1.08rem;color:var(--muted);max-width:42rem}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#06222f}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,32,44,.22) 0%,rgba(4,32,44,.28) 40%,rgba(4,32,44,.78) 78%,rgba(4,32,44,.94) 100%)}
+.hero .slogan,.hero p.sub{text-shadow:0 2px 16px rgba(0,0,0,.55)}
+.hero-in{position:relative;z-index:2;width:100%;padding:110px 0 0}
+.hero .kicker{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.92rem;letter-spacing:.06em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px);
+  padding:8px 16px;border-radius:999px;margin-bottom:22px}
+.hero .kicker b{color:#ffb37a}
+.hero h1{font-size:clamp(3rem,10vw,6.2rem);font-weight:900;letter-spacing:-.01em;text-shadow:0 4px 34px rgba(0,0,0,.35)}
+.hero h1 .amp{color:var(--sun2)}
+.slogan{font-family:var(--serif);font-size:clamp(1.35rem,4.4vw,2.3rem);font-weight:700;margin:18px 0 6px;line-height:1.45}
+.slogan .go{color:#8fe0ef}
+.hero p.sub{max-width:36rem;color:#dceef2;margin:10px 0 30px;font-size:1.02rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:44px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:900;font-size:.98rem;text-decoration:none;border:2px solid transparent;min-height:48px}
+.btn-sun{background:var(--sun);color:#fff}
+.btn-sun:hover{background:#cf5413}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff;background:rgba(255,255,255,.08)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.28);background:rgba(4,32,44,.45);backdrop-filter:blur(8px)}
+.hero-stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.stat{padding:20px 18px 24px;border-left:1px solid rgba(255,255,255,.18)}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{display:block;font-family:var(--serif);font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.1}
+.stat span{font-size:.86rem;color:#c4dde4}
+
+/* wave divider */
+.wave{display:block;width:100%;height:54px;margin-bottom:-1px}
+.wave path{fill:var(--paper)}
+.waveband{background:#06222f}
+
+/* ---------- SECTIONS ---------- */
+section{padding:84px 0}
+.sec-head{max-width:46rem;margin-bottom:44px}
+.sec-head h2{font-size:clamp(1.9rem,5vw,2.9rem);font-weight:900}
+.sec-head .lede{margin-top:14px}
+
+/* two people */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.person{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.person figure{margin:0;position:relative}
+.person figure img{width:100%;height:300px;object-fit:cover}
+.person figcaption{position:absolute;left:14px;bottom:12px;background:rgba(4,32,44,.78);color:#fff;font-size:.8rem;font-weight:700;padding:6px 12px;border-radius:999px}
+.person .body{padding:28px 28px 30px;display:flex;flex-direction:column;gap:12px;flex:1}
+.person .when{font-family:var(--serif);font-weight:900;color:var(--sun);font-size:1.05rem}
+.person h3{font-size:1.75rem;font-weight:900}
+.person h3 small{display:block;font-family:var(--sans);font-size:.92rem;font-weight:700;color:var(--muted);margin-top:4px}
+.person p{margin:0;color:var(--muted)}
+.person ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:9px}
+.person li{padding-left:22px;position:relative;font-size:.96rem}
+.person li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--sea2)}
+.person li b{color:var(--ink)}
+.join-note{margin-top:30px;text-align:center;font-family:var(--serif);font-size:clamp(1.15rem,3vw,1.5rem);font-weight:700;line-height:1.6}
+.join-note em{font-style:normal;color:var(--sun)}
+
+/* landing shore */
+.landing{background:var(--ink);color:#eef7f7}
+@media (prefers-color-scheme:dark){.landing{background:#0d2b3a}}
+.landing .sec-head h2{color:#fff}
+.landing .lede{color:#bcd6de}
+.landing-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:stretch}
+.landing figure{margin:0;position:relative;border-radius:22px;overflow:hidden;min-height:380px}
+.landing figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.landing figcaption{position:absolute;left:16px;bottom:14px;z-index:2;background:rgba(4,32,44,.82);color:#fff;font-size:.84rem;font-weight:700;padding:8px 14px;border-radius:999px}
+.landing-facts{display:grid;gap:16px}
+.fact{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:24px 26px}
+.fact h3{font-size:1.28rem;font-weight:900;color:#fff;margin-bottom:8px}
+.fact h3 span{color:#ffb37a}
+.fact p{margin:0;color:#c9dde3;font-size:.97rem}
+.fact p b{color:#fff}
+@media (max-width:860px){.landing-grid{grid-template-columns:1fr}.landing figure{min-height:280px}}
+
+.bridge{margin-top:56px;border-top:1px solid rgba(255,255,255,.22);padding-top:48px;display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.bridge h3{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:900;color:#fff;line-height:1.4}
+.bridge h3 em{font-style:normal;color:#ffb37a}
+.bridge-lines{display:grid}
+.bridge-line{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.bridge-line:first-child{padding-top:4px}
+.bridge-line b{display:block;font-family:var(--serif);font-size:1.22rem;color:#fff;margin-bottom:6px}
+.bridge-line p{margin:0;color:#c9dde3;font-size:.97rem}
+@media (max-width:860px){.bridge{grid-template-columns:1fr;gap:14px}}
+
+/* that night */
+.night{color:#eef7f7;background:linear-gradient(180deg,#030f18 0%,#06222f 42%,#173f52 74%,#8a4b1f 130%)}
+.night .sec-head h2{color:#fff}
+.night .lede{color:#bcd6de}
+.night-steps{list-style:none;margin:0;padding:0;position:relative}
+.night-steps::before{content:"";position:absolute;top:14px;bottom:14px;left:150px;width:3px;border-radius:3px;
+  background:linear-gradient(180deg,#3fb3c9 0%,#8fe0ef 45%,#f59b23 82%,#ffb37a 100%);opacity:.75}
+.night-step{position:relative;display:grid;grid-template-columns:126px 1fr;gap:64px;padding:22px 0}
+.night-step::before{content:"";position:absolute;left:142px;top:34px;width:19px;height:19px;border-radius:50%;
+  background:#06222f;border:5px solid #3fb3c9;z-index:1}
+.night-step.dawn::before{background:#f59b23;border-color:#f59b23;box-shadow:0 0 0 7px rgba(245,155,35,.22)}
+.night-when{text-align:right;padding-top:8px}
+.night-when b{display:block;font-family:var(--serif);font-size:1.28rem;font-weight:900;line-height:1.3;color:#8fe0ef}
+.night-step.dawn .night-when b{color:#ffb37a}
+.night-when span{display:block;font-size:.82rem;font-weight:700;color:#9db8c2;margin-top:6px}
+.night-body{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:24px 28px}
+.night-body h3{font-size:1.35rem;font-weight:900;color:#fff;margin-bottom:8px}
+.night-body p{margin:0;color:#c9dde3;font-size:.97rem;max-width:44rem}
+.night-body p b{color:#fff}
+.night-quote{margin-top:38px;text-align:center;font-family:var(--serif);font-size:clamp(1.15rem,3vw,1.5rem);font-weight:700;line-height:1.65;color:#fff}
+.night-quote em{font-style:normal;color:#ffb37a}
+@media (max-width:860px){
+  .night-steps::before{left:11px}
+  .night-step{grid-template-columns:1fr;gap:10px;padding:20px 0 20px 44px}
+  .night-step::before{left:3px;top:32px}
+  .night-when{text-align:left;padding-top:4px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .night-body{padding:20px 22px}
+}
+
+/* timeline */
+.timeline-sec{background:var(--foam)}
+.tl-flow{list-style:none;margin:6px 0 0;padding:0;position:relative}
+.tl-flow::before{content:"";position:absolute;top:16px;bottom:16px;left:148px;width:3px;border-radius:3px;
+  background:linear-gradient(180deg,var(--sea2) 0%,var(--sea2) 42%,var(--sun2) 72%,var(--sun) 100%);opacity:.6}
+.tl-item{position:relative;display:grid;grid-template-columns:124px 1fr;gap:68px;padding:24px 0}
+.tl-item:first-child{padding-top:6px}
+.tl-item:last-child{padding-bottom:6px}
+.tl-item::before{content:"";position:absolute;left:140px;top:36px;width:19px;height:19px;border-radius:50%;
+  background:var(--foam);border:5px solid var(--sea2);z-index:1}
+.tl-item:first-child::before{top:18px}
+.tl-item.key::before{background:var(--sun);border-color:var(--sun);box-shadow:0 0 0 6px rgba(232,100,27,.16)}
+.tl-span{position:absolute;left:150px;top:0;transform:translate(-50%,-50%);z-index:2;white-space:nowrap;
+  background:var(--foam);border:1px solid var(--line);color:var(--muted);font-size:.72rem;font-weight:900;
+  padding:2px 10px;border-radius:999px}
+.tl-when{text-align:right;padding-top:8px}
+.tl-item:first-child .tl-when{padding-top:0}
+.tl-when b{display:block;font-family:var(--serif);font-size:2.05rem;font-weight:900;line-height:1;color:var(--sea)}
+.tl-item.key .tl-when b{color:var(--sun)}
+.tl-when span{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-top:8px;line-height:1.55}
+.tl-body{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 30px;position:relative}
+.tl-body::before{content:"";position:absolute;left:-46px;top:42px;width:45px;border-top:3px dashed var(--sea2);opacity:.5}
+.tl-item:first-child .tl-body::before{top:24px}
+.tl-body h3{font-size:clamp(1.3rem,3.2vw,1.65rem);font-weight:900;margin-bottom:10px}
+.tl-body p{margin:0 0 10px;color:var(--muted);max-width:42rem}
+.tl-body p:last-child{margin-bottom:0}
+.tl-tag{display:inline-block;background:var(--foam);color:var(--sea);font-weight:900;font-size:.8rem;padding:5px 13px;border-radius:999px;margin-bottom:12px}
+@media (max-width:860px){
+  .tl-flow::before{left:11px}
+  .tl-item{grid-template-columns:1fr;gap:8px;padding:22px 0 22px 44px}
+  .tl-item::before{left:3px;top:34px}
+  .tl-item:first-child::before{top:16px}
+  .tl-span{left:13px}
+  .tl-when{text-align:left;padding-top:6px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .tl-item:first-child .tl-when{padding-top:0}
+  .tl-when b{font-size:1.75rem}
+  .tl-when span{margin-top:0}
+  .tl-body{padding:22px 22px}
+  .tl-body::before{left:-33px;width:32px;top:40px}
+  .tl-item:first-child .tl-body::before{top:22px}
+}
+
+/* voyages */
+.voy-tabs{display:inline-flex;background:var(--foam);border:1px solid var(--line);border-radius:999px;padding:5px;gap:4px;margin-bottom:36px;flex-wrap:wrap}
+.voy-tab{border:none;background:transparent;color:var(--muted);font-weight:900;padding:10px 22px;border-radius:999px;font-size:.98rem}
+.voy-tab[aria-selected="true"]{background:var(--ink);color:var(--paper)}
+@media (prefers-color-scheme:dark){.voy-tab[aria-selected="true"]{background:#e8f2f4;color:#081a26}}
+.route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:0;position:relative}
+.route::before{content:"";position:absolute;left:4%;right:4%;top:13px;border-top:3px dashed var(--sea2);opacity:.55}
+.stop{position:relative;text-align:center;padding:0 8px}
+.stop i{display:block;width:27px;height:27px;margin:0 auto 14px;border-radius:50%;background:var(--paper);border:5px solid var(--sea2);position:relative;z-index:1}
+.stop.key i{background:var(--sun);border-color:var(--sun);box-shadow:0 0 0 6px rgba(232,100,27,.18)}
+.stop b{display:block;font-family:var(--serif);font-size:1.08rem}
+.stop span{font-size:.84rem;color:var(--muted);line-height:1.55;display:block;margin-top:4px}
+.voy-note{margin-top:34px;background:var(--foam);border-radius:16px;padding:22px 26px;color:var(--muted);font-size:.97rem}
+.voy-note b{color:var(--ink)}
+
+/* places */
+.places{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.place{border-radius:20px;overflow:hidden;position:relative;min-height:340px;display:flex;align-items:flex-end;color:#fff;text-decoration:none}
+.place img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.place:hover img{transform:scale(1.05)}
+.place::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 38%,rgba(4,32,44,.88))}
+.place .in{position:relative;z-index:2;padding:24px}
+.place .where{font-size:.8rem;font-weight:900;letter-spacing:.12em;color:#ffb37a}
+.place h3{font-size:1.45rem;font-weight:900;margin:6px 0 8px}
+.place p{margin:0;font-size:.92rem;color:#dceef2;line-height:1.65}
+
+/* manifesto */
+.manifesto{position:relative;color:#fff;padding:0;overflow:hidden;background:#06222f}
+.manifesto img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.manifesto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,32,44,.82),rgba(4,32,44,.35) 65%,rgba(4,32,44,.1))}
+.manifesto .wrap{position:relative;z-index:2;padding-top:110px;padding-bottom:110px}
+.manifesto h2{font-size:clamp(2rem,6vw,3.6rem);font-weight:900;max-width:16em;line-height:1.35}
+.manifesto h2 .go{color:#8fe0ef}
+.manifesto p{max-width:34rem;color:#e3f0f3;margin:22px 0 0;font-size:1.05rem}
+
+/* together */
+.together{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.act{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 28px}
+.act .num{font-family:var(--serif);font-size:2rem;font-weight:900;color:var(--sun);line-height:1}
+.act h3{font-size:1.3rem;font-weight:900;margin:14px 0 10px}
+.act p{margin:0;color:var(--muted);font-size:.96rem}
+
+footer{border-top:1px solid var(--line);padding:46px 0 calc(46px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.foot{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-start}
+.foot .brand{font-family:var(--serif);font-weight:900;font-size:1.25rem}
+.foot .brand span{display:block;font-family:var(--sans);font-weight:500;font-size:.9rem;color:var(--muted);margin-top:6px}
+.sources{font-size:.86rem;color:var(--muted);max-width:34rem}
+.sources b{color:var(--ink)}
+.sources ul{margin:8px 0 0;padding-left:18px}
+.sources a{padding:2px 0;display:inline-block}
+
+.reveal{opacity:1;transform:none}
+
+@media (max-width:860px){
+  section{padding:60px 0}
+  .duo,.places,.together{grid-template-columns:1fr}
+  .place{min-height:280px}
+  .route{grid-template-columns:1fr 1fr;gap:30px 0}
+  .route::before{display:none}
+  .hero{min-height:88svh}
+  .hero .kicker{flex-wrap:wrap;justify-content:center;text-align:center;font-size:.82rem;line-height:1.6;border-radius:20px;padding:10px 16px;row-gap:2px}
+  .hero-cta .btn{padding:12px 20px}
+  .hero-stats .wrap{grid-template-columns:repeat(3,1fr)}
+  .stat{padding:16px 10px 20px}
+  .stat span{font-size:.76rem}
+}
+
+/* chapter nav + story flow */
+.chapnav{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.chapnav .wrap{display:flex;flex-wrap:wrap;gap:6px;padding-top:10px;padding-bottom:10px;align-items:center}
+.chapnav a{text-decoration:none;color:var(--muted);font-weight:700;font-size:.9rem;padding:8px 14px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+.chapnav a:hover{background:var(--foam);color:var(--ink)}
+.chapnav a b{color:var(--sun);margin-right:6px;font-family:var(--serif)}
+section{scroll-margin-top:64px}
+.person figure img.statue{height:380px;object-position:center 28%}
+.statue-pair{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.statue-pair figure{margin:0;border-radius:20px;overflow:hidden;position:relative;border:1px solid var(--line)}
+.statue-pair img{width:100%;height:300px;object-fit:cover}
+.statue-pair figcaption{position:absolute;left:14px;bottom:12px;background:rgba(4,32,44,.8);color:#fff;font-size:.8rem;font-weight:700;padding:6px 12px;border-radius:999px}
+.statue-note{grid-column:1/-1;text-align:center;color:var(--muted);margin:2px auto 0;max-width:40rem;font-size:.97rem}
+.statue-note b{color:var(--ink)}
+.landing-pair{margin-top:26px;display:grid;grid-template-columns:1.55fr 1fr;gap:22px}
+.landing-pair figure{min-height:300px}
+.landing-pair figure img{object-position:center 45%}
+/* today / tour */
+.today{background:var(--foam)}
+.today-banner{border-radius:18px;overflow:hidden;margin-bottom:30px;border:1px solid var(--line)}
+.today-banner img{width:100%;height:auto}
+.today-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:30px;align-items:start}
+.today-poster{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);position:sticky;top:84px}
+.today-poster img{width:100%;height:auto}
+.today-col{display:grid;gap:22px}
+.today-col figure{margin:0;border-radius:20px;overflow:hidden;position:relative;border:1px solid var(--line)}
+.today-col figure img{width:100%;height:320px;object-fit:cover}
+.today-col figcaption{position:absolute;left:14px;bottom:12px;background:rgba(4,32,44,.82);color:#fff;font-size:.82rem;font-weight:700;padding:7px 13px;border-radius:999px;max-width:calc(100% - 28px)}
+.today-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 30px}
+.today-card h3{font-size:1.45rem;font-weight:900;margin-bottom:12px;line-height:1.45}
+.today-card p{margin:0 0 12px;color:var(--muted)}
+.today-card p:last-child{margin-bottom:0}
+.today-meta{display:grid;grid-template-columns:1fr 1fr;gap:14px 22px;margin:20px 0 0;padding:20px 0 0;border-top:1px solid var(--line)}
+.today-meta dt{font-size:.8rem;font-weight:900;color:var(--sun);letter-spacing:.06em}
+.today-meta dd{margin:3px 0 0;font-weight:700;font-size:.96rem;line-height:1.55}
+.today-strip{margin-top:30px;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.today-strip img{width:100%;height:auto}
+/* added photos: sindori stone, chaebada tewoo, memorial rite */
+.landing-trio{margin-top:26px;display:grid;grid-template-columns:1fr 1.25fr .85fr;gap:22px}
+.landing-trio figure{min-height:300px}
+.landing-trio figure img{object-position:center 45%}
+.person figure img.chaebada{height:380px;object-position:center 62%}
+.voy-figure{margin:30px 0 0;border-radius:20px;overflow:hidden;position:relative;border:1px solid var(--line)}
+.voy-figure img{width:100%;height:420px;object-fit:cover;object-position:center 58%}
+.voy-figure figcaption{position:absolute;left:14px;bottom:12px;background:rgba(4,32,44,.82);color:#fff;font-size:.84rem;font-weight:700;padding:7px 13px;border-radius:999px;max-width:calc(100% - 28px)}
+.rite{margin-bottom:44px}
+.rite-head{max-width:44rem;margin-bottom:24px}
+.rite-head h3{font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:900;line-height:1.4}
+.rite-head p{color:var(--muted);margin:12px 0 0}
+.rite-head p b{color:var(--ink)}
+.rite-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.rite-grid figure{margin:0;border-radius:20px;overflow:hidden;position:relative;border:1px solid var(--line)}
+.rite-grid figure img{width:100%;height:340px;object-fit:cover}
+.rite-grid figcaption{position:absolute;left:14px;bottom:12px;background:rgba(4,32,44,.82);color:#fff;font-size:.82rem;font-weight:700;padding:7px 13px;border-radius:999px;max-width:calc(100% - 28px)}
+.today-sub{font-family:var(--serif);font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:900;line-height:1.4;margin:0 0 24px}
+@media (max-width:860px){
+  .chapnav a{font-size:.82rem;padding:7px 11px}
+  .statue-pair{grid-template-columns:1fr}
+  .statue-pair img{height:240px}
+  .person figure img.statue{height:340px}
+  .landing-pair{grid-template-columns:1fr}
+  .landing-pair figure{min-height:250px}
+  .today-grid{grid-template-columns:1fr}
+  .today-poster{position:static;max-width:480px;margin:0 auto;width:100%}
+  .today-col figure img{height:250px}
+  .today-meta{grid-template-columns:1fr}
+  .landing-trio{grid-template-columns:1fr}
+  .landing-trio figure{min-height:250px}
+  .person figure img.chaebada{height:320px}
+  .voy-figure img{height:280px}
+  .rite-grid{grid-template-columns:1fr}
+  .rite-grid figure img{height:260px}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <img class="bg" src="assets/hero-seongsan-dogurial.jpg" alt="성산일출봉과 대정읍 신도리 도구리알 해안이 한눈에 펼쳐지는 푸른 제주 바다" />
+  <div class="hero-in">
+    <div class="wrap">
+      <span class="kicker"><b>1653년 8월 15일 밤</b> 신도리 도구리알 표착 &nbsp;·&nbsp; <b>1996</b> 테우 탐험 &nbsp;·&nbsp; 그리고 오늘</span>
+      <h1>하멜<span class="amp">과</span> 채바다</h1>
+      <p class="slogan">파도를 타며 하나로 잇다.<br><span class="go">제주도에서 더 넓은 바다로~</span></p>
+      <p class="sub">370여 년 전, 폭풍에 밀려 제주 대정읍 신도리 도구리알 해안에 닿은 네덜란드 선원 헨드릭 하멜.
+      그 바닷가에는 하멜 위령비가 서 있고, 앞바다에는 남방큰돌고래 무리가 자주 나타납니다.
+      그 위령비를 세운 사람은, 표착지의 역사적 사실을 확인하려 애쓰며 그 바다를 제 발로 건넌 제주 사람 채바다입니다.
+      신도리 위령비가 두 사람을 잇는 자리에서, 제주의 이야기는 세계로 열립니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-sun" href="#night">그날 밤부터 읽기 ↓</a>
+        <a class="btn btn-ghost" href="#landing">신도리 도구리알 위령비 보기</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="wrap">
+        <div class="stat"><b>13년</b><span>하멜이 조선에 머문 시간</span></div>
+        <div class="stat"><b>6일 밤낮</b><span>채바다의 테우, 성산포에서 고토열도까지</span></div>
+        <div class="stat"><b>2017</b><span>채바다가 신도리에 세운 하멜 위령비</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="waveband" aria-hidden="true">
+  <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none"><path d="M0,30 C180,54 360,6 540,26 C720,46 900,10 1080,28 C1260,46 1380,20 1440,30 L1440,54 L0,54 Z"/></svg>
+</div>
+
+
+<nav class="chapnav" aria-label="이야기 차례">
+  <div class="wrap">
+    <a href="#night"><b>1</b>그날 밤</a>
+    <a href="#story"><b>2</b>두 사람</a>
+    <a href="#landing"><b>3</b>도구리알 위령비</a>
+    <a href="#timeline"><b>4</b>연혁</a>
+    <a href="#voyages"><b>5</b>두 항해</a>
+    <a href="#places"><b>6</b>장소</a>
+    <a href="#today"><b>7</b>오늘의 기행</a>
+  </div>
+</nav>
+
+<!-- THAT NIGHT -->
+<section class="night" id="night">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow" style="color:#ffb37a">첫 번째 이야기 · 1653년 8월 15일 밤</p>
+      <h2>1653년 8월 15일 밤에서 새벽까지</h2>
+      <p class="lede">표착은 하루의 날짜가 아니라, 하룻밤의 일이었습니다. 8월 15일 밤 폭풍이 절정에 달했고,
+      배가 부서진 뒤 살아남은 사람들은 16일 새벽, 도구리알 해변에서 서로를 찾았습니다.</p>
+    </div>
+    <ol class="night-steps">
+      <li class="night-step reveal">
+        <div class="night-when"><b>8월 15일 밤</b><span>폭풍의 절정</span></div>
+        <div class="night-body">
+          <h3>돛대마저 버린 밤</h3>
+          <p>대만을 떠나 나가사키로 가던 스페르베르호는 며칠째 폭풍에 밀리고 있었습니다. 15일, 풍랑은 더욱 심해져 선미의 관망대가 떨어져 나가고 탈출용 작은 배마저 잃었습니다. 배 안으로 물이 스며들자 선원들은 짐과 돛대까지 버려야 했습니다.</p>
+        </div>
+      </li>
+      <li class="night-step reveal">
+        <div class="night-when"><b>그 밤</b><span>육지를 보다</span></div>
+        <div class="night-body">
+          <h3>“육지가 보인다!”</h3>
+          <p>어둠 속에서 한 선원이 육지가 보인다고 외쳤습니다. 그곳이 제주였습니다. 닻을 내려 정박하려 했지만 혹심한 풍랑에 뜻을 이루지 못했고, 거대한 파도가 거듭 밀려들었습니다.</p>
+        </div>
+      </li>
+      <li class="night-step reveal">
+        <div class="night-when"><b>15분</b><span>배가 부서지다</span></div>
+        <div class="night-body">
+          <h3>아름다운 배가 산산조각 나다</h3>
+          <p>배는 해안에 세 번 부딪히며 완전히 부서졌습니다. 하멜은 적었습니다. <b>“15분도 안 되는 사이에 아름다운 배가 산산조각 났고, 우리는 64명에서 36명으로 줄었다.”</b> 해안에 닿은 이들은 대부분 옷이 찢기고 크게 다친 상태였습니다.</p>
+        </div>
+      </li>
+      <li class="night-step dawn reveal">
+        <div class="night-when"><b>8월 16일 새벽</b><span>서로를 찾다</span></div>
+        <div class="night-body">
+          <h3>해변을 걸으며 외치다</h3>
+          <p>동이 트자 움직일 수 있는 사람들이 해변을 걸으며 외쳐, 흩어진 동료들을 찾았습니다. 모인 사람은 <b>36명</b>, 대부분 중상을 입고 있었습니다. 선장 레이니어 에흐버츠는 바닷가에서 숨진 채 발견돼 그 자리에 묻혔습니다.</p>
+        </div>
+      </li>
+      <li class="night-step dawn reveal">
+        <div class="night-when"><b>그날 정오</b><span>바람이 잦다</span></div>
+        <div class="night-body">
+          <h3>돛 조각으로 천막을 치다</h3>
+          <p>정오 무렵 비와 바람이 잦아들자, 생존자들은 난파선에서 건진 돛 조각으로 천막을 쳤습니다. 13년 조선 생활의 첫날이 그렇게 도구리알 해변에서 시작됐습니다.</p>
+        </div>
+      </li>
+    </ol>
+    <p class="night-quote reveal">8월 15일 밤의 폭풍이 배를 부쉈고,<br>16일 새벽의 빛이 <em>36명의 생존자</em>를 비췄습니다.</p>
+  </div>
+</section>
+
+<!-- TWO PEOPLE -->
+<section id="story">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">두 번째 이야기 · 두 사람, 하나의 바다</p>
+      <h2>두 사람, 하나의 바다</h2>
+      <p class="lede">그 밤 살아남은 사람들 가운데 하멜이 있었습니다. 그리고 340여 년 뒤, 그 바다를 거꾸로 건넌 채바다가 있었습니다. 한 사람은 바다에 밀려 제주에 왔고, 한 사람은 바다를 향해 제주를 떠났습니다.
+      방향은 반대였지만, 두 사람이 남긴 길은 하나로 이어집니다.</p>
+    </div>
+
+    <div class="duo">
+      <article class="person reveal">
+        <figure>
+          <img class="statue" src="assets/hamel-statue-front.jpg" alt="한 팔을 뻗어 방향을 가리키는 하멜 동상 앞모습" />
+          <figcaption>하멜 동상 · 바다를 가리키는 손끝</figcaption>
+        </figure>
+        <div class="body">
+          <span class="when">1653 — 1666</span>
+          <h3>헨드릭 하멜<small>Hendrick Hamel · 네덜란드 동인도회사 서기</small></h3>
+          <p>일본 나가사키로 가던 무역선 스페르베르호가 태풍을 만나 제주 대정읍 신도리 도구리알 해안에서 부서졌습니다.
+          살아남은 하멜 일행은 조선에 13년 넘게 머물렀고, 그 기록은 유럽에 조선을 알린 첫 책이 되었습니다.</p>
+          <ul>
+            <li><b>1653년 8월 15일 밤</b> 대정읍 신도리 도구리알 해안에서 난파 — 16일 새벽, 64명 중 36명이 살아남았음을 확인했습니다</li>
+            <li><b>도구리알 해안</b>의 하멜 위령비는 2017년 채바다가 주도해 세웠습니다</li>
+            <li><b>제주 → 한양 → 강진 → 여수</b>, 조선의 땅에서 보낸 13년</li>
+            <li><b>1668년</b> 『하멜표류기』 출간 — 밀린 월급을 청구하려 쓴 보고서가 세계의 책이 되다</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="person reveal">
+        <figure>
+          <img class="chaebada" src="assets/chaebada-tewoo-2016.jpg" alt="밀짚모자를 쓰고 테우에 앉아 바다를 건너는 해양탐험가 채바다" />
+          <figcaption>해양탐험가 채바다 · 테우 위에서 (2016)</figcaption>
+        </figure>
+        <div class="body">
+          <span class="when">1996 — 2022</span>
+          <h3>채바다<small>蔡波多 · 고대해양탐험가이자 시인, 성산포 출신</small></h3>
+          <p>통나무를 엮은 제주 전통 떼배 테우에 몸을 싣고 현해탄을 건넌 사람.
+          고대의 뱃길을 몸으로 되살리던 탐험에서 그는 하멜을 만났고, 평생 그 인연을 이어 갔습니다. 표착지가 어디인지 기록과 현장을 대조해 확인하려 애썼고, 마침내 신도리 도구리알에 위령비를 세웠습니다.</p>
+          <ul>
+            <li><b>1996년 5월</b> 테우로 성산포를 떠나 6일 밤낮 항해 끝에 일본 고토열도에 닿다</li>
+            <li><b>한국하멜기념사업회</b>를 세워 26년간 하멜 연구와 기념사업을 이끌다</li>
+            <li><b>2005년 성산포 바다박물관</b>을 열고, 소장 유물 160여 점을 국립해양박물관에 기증하다</li>
+            <li><b>2017년 8월</b> 신도리 도구리알에 하멜일행 난파희생자 위령비를 세우다</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="statue-pair reveal">
+      <figure>
+        <img src="assets/hamel-statue-back.jpg" alt="위에서 본 하멜 동상 뒷모습" />
+        <figcaption>하멜 동상 · 뒷모습</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/hamel-statue-top.jpg" alt="위에서 본 하멜 동상 앞모습" />
+        <figcaption>하멜 동상 · 위에서 본 모습</figcaption>
+      </figure>
+      <p class="statue-note">동상을 돌려 보면, 하멜은 <b>한쪽 팔을 곧게 뻗어 방향을 가리키고</b> 있습니다.
+      그 손끝이 향하는 곳이 제주였고, 그 기록이 향한 곳이 세계였습니다.</p>
+    </div>
+
+    <p class="join-note reveal">위령비를 세운 사람이 바로 <em>채바다</em>입니다.<br>
+    신도리 위령비가 하멜과 채바다를 잇고, 두 사람은 지금도 함께 바다로 이어집니다.</p>
+  </div>
+</section>
+
+
+<!-- LANDING SHORE -->
+<section class="landing" id="landing">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">세 번째 이야기 · 표착지와 위령비</p>
+      <h2>표착지, 신도리 도구리알 해안</h2>
+      <p class="lede">두 사람을 잇는 자리는 어디일까요. 하멜 일행이 닿은 곳은 제주 서쪽, 서귀포시 대정읍 신도리 도구리알 해안입니다.
+      제주목사 이익태의 『지영록』은 난파 지점을 대정현 차귀진 아래 대야수 연변으로 적었고,
+      그 자리가 오늘의 신도리 도구리알 일대로 이어집니다. 그 바닷가에 위령비를 세운 사람이 바로 채바다입니다.</p>
+    </div>
+    <div class="landing-grid">
+      <figure class="reveal">
+        <img src="assets/memorial-front.jpg" alt="신도리 도구리알 해안의 하멜일행 난파희생자 위령비와 안내판, 뒤로 펼쳐진 바다" style="object-position:center 42%" />
+        <figcaption>신도리 도구리알 · 하멜일행 난파희생자 위령비</figcaption>
+      </figure>
+      <div class="landing-facts">
+        <div class="fact reveal">
+          <h3><span>채바다</span> — 위령비를 세운 사람</h3>
+          <p>도구리알 해안의 <b>하멜일행 난파희생자 위령비</b>는 채바다의 제안으로 세워졌습니다.
+          2017년 8월 16일, 표착 364주년 되는 날 해양탐험문화연구소와 하멜기념사업회, 신도2리가 함께 제막했습니다.
+          고향으로 돌아가지 못한 선원들의 넋을 기리는 자리에서 해마다 추모 위령제가 열립니다.</p>
+        </div>
+        <div class="fact reveal">
+          <h3><span>돌고래</span> — 무리가 자주 나타나는 바다</h3>
+          <p>도구리알 앞바다는 제주 <b>남방큰돌고래</b> 무리가 자주 등장하는 곳으로 알려져 있습니다.
+          해안 가까이까지 다가와 헤엄치는 모습을 바닷가에서 볼 수 있어,
+          신도리 앞바다는 돌고래 서식지로 보호받는 바다이기도 합니다.</p>
+        </div>
+        <div class="fact reveal">
+          <h3><span>확인</span> — 역사적 사실을 바로잡으려 애쓴 채바다</h3>
+          <p>채바다는 『지영록』의 대야수 기록을 근거로 연구자들과 현장을 탐사했고,
+          하멜 일행의 이동 거리와 시간을 분석해 표착지가 신도2리 해안이라는 주장을 이어 왔습니다.
+          그는 <b>“역사적 사실을 바로 알려야겠다”</b>는 생각에서 신도리에 위령비를 세웠다고 밝혔습니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="landing-trio">
+      <figure class="reveal">
+        <img src="assets/sindori-stone.jpg" alt="바닷가 광장에 선 신도2리 표지석" />
+        <figcaption>신도2리 표지석 · 마을로 들어서는 입구</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="assets/memorial-sunset.jpg" alt="바다를 등진 하멜일행 난파희생자 위령비 앞에서 이야기를 듣는 사람들" />
+        <figcaption>위령비 앞에서 듣는 이야기 · 도구리알 해안</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="assets/dolphins-leap.jpg" alt="도구리알 앞바다 가까이에서 뛰어오르는 남방큰돌고래" />
+        <figcaption>도구리알 앞바다 · 남방큰돌고래 무리</figcaption>
+      </figure>
+    </div>
+
+    <div class="bridge reveal">
+      <h3>신도리 위령비가<br><em>두 사람을 잇습니다</em></h3>
+      <div class="bridge-lines">
+        <div class="bridge-line">
+          <b>위령비를 세운 사람이 바로 채바다</b>
+          <p>채바다는 제주 동쪽 성산포에서 서쪽 도구리알 해안까지 찾아와, 바다에서 목숨을 잃은 선원들을 기려 왔습니다. 그 기도와 제안이 2017년 위령비 건립으로 이어졌습니다.</p>
+        </div>
+        <div class="bridge-line">
+          <b>역사적 사실 확인에 노력한 채바다</b>
+          <p>기록을 읽고, 현장을 걷고, 지형을 대조하며 표착지를 바로잡으려 애쓴 시간. 위령비는 추모의 비이자, 사실을 제자리에 돌려놓으려는 노력의 증거입니다.</p>
+        </div>
+        <div class="bridge-line">
+          <b>하멜과 채바다가 함께 바다로 이어가는 지금</b>
+          <p>위령비 앞에서는 추모가 이어지고, 앞바다에서는 남방큰돌고래 무리가 파도를 탑니다. 하멜의 기록과 채바다의 항해가 만나는 이 바닷가에서, 이야기는 지금도 더 넓은 바다로 나아갑니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="timeline-sec" id="timeline">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">네 번째 이야기 · 시간의 흐름</p>
+      <h2>파도가 이어 온 시간</h2>
+      <p class="lede">1653년 표착부터 2022년, 그리고 오늘까지 — 시간 순서대로 하나의 흐름으로 이어지는 연혁입니다.</p>
+    </div>
+    <ol class="tl-flow" id="tlFlow" aria-label="하멜과 채바다 연혁, 연도 순서대로 이어지는 흐름"></ol>
+  </div>
+</section>
+
+<!-- VOYAGES -->
+<section id="voyages">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">다섯 번째 이야기 · 두 번의 항해</p>
+      <h2>두 번의 항해, 거꾸로 흐르는 길</h2>
+      <p class="lede">하멜의 길은 제주로 들어와 세계로 나갔고, 채바다의 길은 제주에서 출발해 그 바다를 되짚었습니다.</p>
+    </div>
+    <div class="voy-tabs" role="tablist" aria-label="항해 선택">
+      <button class="voy-tab" role="tab" aria-selected="true" data-voy="hamel">하멜의 길 · 1653</button>
+      <button class="voy-tab" role="tab" aria-selected="false" data-voy="chae">채바다의 길 · 1996</button>
+    </div>
+    <ol class="route" id="routeList"></ol>
+    <div class="voy-note" id="voyNote"></div>
+    <figure class="voy-figure reveal">
+      <img src="assets/chaebada-tewoo-coast.jpg" alt="제주 해안 절벽을 배경으로 테우에 앉은 채바다" />
+      <figcaption>테우 위의 채바다 (2016) · 통나무를 엮은 떼배로 현해탄을 건넜습니다</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- PLACES -->
+<section id="places" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">여섯 번째 이야기 · 장소</p>
+      <h2>이야기가 머무는 자리</h2>
+      <p class="lede">책 속에만 있는 이야기가 아닙니다. 지금도 걸어가 만날 수 있는 바닷가에 남아 있습니다.</p>
+    </div>
+    <div class="places">
+      <a class="place reveal" href="#landing">
+        <img src="assets/sindori-coast.jpg" alt="대정읍 신도리 도구리알로 이어지는 노을해안로와 제주 서쪽 바다" />
+        <div class="in">
+          <span class="where">JEJU · 대정읍 신도리</span>
+          <h3>도구리알 해안 · 하멜 위령비</h3>
+          <p>1653년 하멜 일행이 표착한 바닷가. 채바다가 세운 하멜 위령비가 서 있고, 앞바다에는 남방큰돌고래 무리가 자주 나타납니다.</p>
+        </div>
+      </a>
+      <a class="place reveal" href="#voyages">
+        <img src="assets/seongsan.jpg" alt="성산일출봉 너머로 떠오르는 해와 제주 바다" />
+        <div class="in">
+          <span class="where">JEJU · 성산포</span>
+          <h3>성산포, 채바다의 출발점</h3>
+          <p>채바다가 나고 자란 포구. 1996년 테우는 이곳에서 돛을 올렸고, 바다박물관도 이곳에 문을 열었습니다.</p>
+        </div>
+      </a>
+      <a class="place reveal" href="#together">
+        <img src="assets/gorinchem.jpg" alt="네덜란드 고린험의 운하와 오래된 건물들" />
+        <div class="in">
+          <span class="where">NETHERLANDS · 고린험</span>
+          <h3>하멜의 고향, 고린험</h3>
+          <p>하멜이 태어난 네덜란드 운하의 도시. 2005년 하멜재단이 발족해 제주와 해마다 인연을 이어 가고 있습니다.</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TODAY TOUR -->
+<section class="today" id="today">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">일곱 번째 이야기 · 오늘의 기행</p>
+      <h2>지금도 이어지는 기행</h2>
+      <p class="lede">이야기는 책 속에만 머물지 않습니다. 해마다 위령비 앞에서 추모식이 열리고,
+      사람들이 직접 바닷가를 찾아가 하멜의 기록 속 제주를 다시 읽는 기행도 이어지고 있습니다.</p>
+    </div>
+    <div class="rite">
+      <div class="rite-head reveal">
+        <h3>위령비 앞, 해마다 이어지는 추모</h3>
+        <p><b>2023년 8월 13일</b>, 신도2리 도구리알에서 하멜일행 난파 희생자 추모식이 열렸습니다.
+        신도2리마을회와 신도2리향민회, 네덜란드를 사랑하는 사람들의 모임, 한국하멜기념사업회가 함께 마련한 자리입니다.
+        위령비 앞에는 태극기와 네덜란드 국기가 나란히 서고, 고향으로 돌아가지 못한 선원들을 기리는 마음이
+        제주와 네덜란드를 하나로 잇습니다. 채바다가 세운 위령비에서 시작된 추모가 이렇게 해마다 이어집니다.</p>
+      </div>
+      <div class="rite-grid">
+        <figure class="reveal">
+          <img src="assets/memorial-rite-flags.jpg" alt="태극기와 네덜란드 국기가 나란히 선 하멜일행 난파희생자 위령비 앞 추모식" />
+          <figcaption>위령비 앞 추모식 · 태극기와 네덜란드 국기</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/memorial-ceremony-2023.jpg" alt="2023년 8월 13일 신도2리 도구리알 하멜일행 난파 희생자 추모식 단체사진" />
+          <figcaption>2023년 8월 13일 · 신도2리 도구리알 추모식 단체사진</figcaption>
+        </figure>
+      </div>
+    </div>
+    <h3 class="today-sub reveal">그리고, 기록을 다시 읽는 기행으로</h3>
+    <figure class="today-banner reveal" style="margin-left:0;margin-right:0">
+      <img src="assets/tour-banner-purple.jpg" alt="하멜 역사, 문화기행 토크 콘서트 현수막 — 하멜의 기록 속 제주를 다시 읽다" />
+    </figure>
+    <div class="today-grid">
+      <figure class="today-poster reveal">
+        <img src="assets/tour-poster.jpg" alt="하멜 역사, 문화기행 토크콘서트 포스터 — 하멜의 기록 속 제주를 다시 읽다" />
+      </figure>
+      <div class="today-col">
+        <div class="today-card reveal">
+          <h3>“하멜의 기록 속 제주를 다시 읽다”</h3>
+          <p>2025년 12월 27일, 제주특별자치도가 주최하고 한국하멜기념사업회가 주관한
+          <b>‘하멜 역사, 문화기행 토크 콘서트’</b>가 열렸습니다. 오전에는 역사·문화기행으로 현장을 찾고,
+          오후에는 토크 콘서트로 기록을 함께 읽는 하루였습니다.</p>
+          <p>370여 년 전 도구리알에 닿은 이방인의 기록이, 오늘 제주 사람들이 모여 다시 읽는 이야기가 된 것입니다.
+          채바다가 세운 위령비에서 시작된 인연이 이렇게 다음 사람들로 이어집니다.</p>
+          <dl class="today-meta">
+            <div><dt>주최</dt><dd>제주특별자치도</dd></div>
+            <div><dt>주관</dt><dd>한국하멜기념사업회</dd></div>
+            <div><dt>일시</dt><dd>2025년 12월 27일 · 기행 오전 9시, 토크 콘서트 12시 30분</dd></div>
+            <div><dt>장소</dt><dd>서귀포시 대정읍 하모항구로 32, 워케이션센터 촌-피스</dd></div>
+          </dl>
+        </div>
+        <figure class="reveal">
+          <img src="assets/tour-group.jpg" alt="하멜 역사, 문화기행 현수막을 들고 선 참가자들 단체사진" />
+          <figcaption>역사·문화기행 단체사진 · “유럽에 조선을 처음 소개한 하멜과 제주의 글로벌한 인연”</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/tour-banner-hall.jpg" alt="행사장에 걸린 하멜 역사, 문화기행 토크 콘서트 현수막" />
+          <figcaption>토크 콘서트 현장 · 하멜의 기록 속 제주를 다시 읽다</figcaption>
+        </figure>
+      </div>
+    </div>
+    <figure class="today-strip reveal" style="margin-left:0;margin-right:0">
+      <img src="assets/tour-banner-blue.jpg" alt="하멜 역사, 문화기행 토크 콘서트 안내 현수막" />
+    </figure>
+  </div>
+</section>
+
+<!-- TOGETHER -->
+<section id="together">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">함께 잇기</p>
+      <h2>함께 잇는 세 가지 방법</h2>
+    </div>
+    <div class="together">
+      <div class="act reveal">
+        <div class="num">01</div>
+        <h3>기록으로 잇기</h3>
+        <p>하멜표류기를 다시 읽고, 제주의 바다 이야기를 글로 남기는 일. 블로그와 책, 영상으로 기록이 쌓일수록 길은 넓어집니다.</p>
+      </div>
+      <div class="act reveal">
+        <div class="num">02</div>
+        <h3>현장에서 만나기</h3>
+        <p>채바다가 세운 대정읍 신도리 도구리알 해안의 하멜 위령비에서 시작해, 강진 전라병영성 하멜기념관과 여수 하멜전시관까지. 발로 찾아가면 이야기가 풍경이 됩니다.</p>
+      </div>
+      <div class="act reveal">
+        <div class="num">03</div>
+        <h3>다음 세대와 항해하기</h3>
+        <p>테우를 띄우고, 학술세미나를 열고, 고린험과 손잡는 일. 채바다가 꿈꾼 다음 항해를 젊은 세대가 이어 받습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto">
+  <img class="bg" src="assets/seongsan.jpg" alt="" aria-hidden="true" />
+  <div class="wrap reveal">
+    <p class="eyebrow" style="color:#ffb37a">제주도에서 더 넓은 바다로</p>
+    <h2>제주도에서<br><span class="go">더 넓은 바다로~</span></h2>
+    <p>제주는 섬이지만, 닫힌 섬이 아닙니다. 370여 년 전 신도리 도구리알에 표착한 이방인의 기록이 세계로 나갔고,
+    떼배 한 척이 현해탄을 건넜습니다. 채바다가 세운 신도리 위령비가 하멜과 채바다를 잇고, 앞바다에서 돌고래 무리가 파도를 타듯,
+    파도를 타는 사람에게 바다는 벽이 아니라 길입니다. 하멜과 채바다가 이은 이 길을, 이제 우리가 이어 갑니다.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div class="brand">하멜과 채바다
+      <span>파도를 타며 하나로 잇다 · 제주도에서 더 넓은 바다로</span>
+    </div>
+    <div class="sources">
+      <b>참고한 기록</b>
+      <p style="margin:8px 0 0">사진은 하멜 동상, 테우 위의 채바다, 신도2리 표지석과 도구리알 하멜일행 난파희생자 위령비, 추모식과 하멜 역사·문화기행 토크 콘서트 자료를 사용했습니다.</p>
+      <ul>
+        <li><a href="https://www.donga.com/news/Culture/article/all/20100102/25163049/1" target="_blank" rel="noopener">동아일보 — 표류의 길, 코레아 유럽을 만나다</a></li>
+        <li><a href="https://historianews.co.kr/news/254" target="_blank" rel="noopener">히스토리아 뉴스 — 『하멜 표류기』, 13년 억류 끝에 나온 조선 기록</a></li>
+        <li><a href="https://encykorea.aks.ac.kr/Article/E0060599" target="_blank" rel="noopener">한국민족문화대백과사전 — 하멜표류기 (8월 15일 밤의 폭풍과 난파)</a></li>
+        <li><a href="https://www.hendrick-hamel.henny-savenije.pe.kr/holland5.htm" target="_blank" rel="noopener">하멜 일지 영문본 — 8월 16일 새벽, 생존자 36명 확인</a></li>
+        <li><a href="https://www.munhwa.com/article/11333058" target="_blank" rel="noopener">문화일보 — 전통 떼배 타고 현해탄 건넌 고대해양문화 탐험가 채바다</a></li>
+        <li><a href="https://www.yna.co.kr/view/AKR20140813087200056" target="_blank" rel="noopener">연합뉴스 — 하멜 제주 표착지는 대정읍 신도2리 해안</a></li>
+        <li><a href="https://www.newsnjeju.com/news/articleView.html?idxno=227557" target="_blank" rel="noopener">뉴스N제주 — 진짜 하멜 표착지는 신도2리 도구리알 해안, 규명 보고서 제출</a></li>
+        <li><a href="https://www.yna.co.kr/view/AKR20170811145800056" target="_blank" rel="noopener">연합뉴스 — '하멜표류기' 희생 선원들 넋 기리는 위령비 제주에 건립 (2017)</a></li>
+        <li><a href="https://www.newsnjeju.com/news/articleView.html?idxno=169758" target="_blank" rel="noopener">뉴스N제주 — 하멜일행 난파희생자 위령비 건립 경과 보고와 위령제</a></li>
+        <li><a href="https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=0094408d-a76d-43d1-b9e7-6ee2a5551434" target="_blank" rel="noopener">대한민국 구석구석 — 신도포구 도구리알과 남방큰돌고래</a></li>
+      </ul>
+      <p style="margin:12px 0 0">표착지는 『지영록』의 대야수 기록을 근거로 신도리 도구리알로 적었고, 공식 지정을 위한 규명 작업이 이어지고 있습니다. 생존자 수처럼 기록마다 다른 숫자는 단정하지 않고 함께 적었습니다.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+var TIMELINE=[
+ {y:"1653",tag:"하멜 · 표착",sub:"8월 15일 밤 — 16일 새벽 · 신도리 도구리알",h:"태풍이 데려온 손님",
+  p:["1653년 8월 15일 밤, 대만에서 일본 나가사키로 가던 네덜란드 무역선 스페르베르호가 태풍에 밀려 제주 대정읍 신도리 도구리알 해안에서 부서졌습니다. 16일 새벽 해변을 걸으며 서로를 찾은 생존자는 36명이었습니다. 제주목사 이익태의 『지영록』은 그곳을 대정현 차귀진 아래 대야수 연변으로 적었습니다. 하멜의 기록으로는 64명 중 36명이 살아남았고, 조선의 기록인 『효종실록』은 38명으로 적었습니다.",
+     "낯선 섬에 닿은 이들에게 도구리알 바닷가는 구원이자, 13년 긴 여정의 시작이었습니다. 오늘 그 해안에는 난파 희생자를 기리는 하멜 위령비가 서 있고, 앞바다에는 남방큰돌고래 무리가 자주 나타납니다."]},
+ {y:"1666",tag:"하멜 · 탈출",sub:"여수에서 일본으로",h:"13년 만의 출항",
+  p:["제주와 한양, 강진과 여수를 거치며 13년을 보낸 뒤, 1666년 9월 하멜을 포함한 8명이 작은 배로 조선 땅을 빠져나가 일본 나가사키에 닿았습니다.",
+     "남은 동료들도 뒤에 일본의 주선으로 풀려나 고향으로 돌아갔습니다."]},
+ {y:"1668",tag:"하멜 · 기록",sub:"암스테르담",h:"월급 청구서가 세계의 책이 되다",
+  p:["하멜은 동인도회사에 밀린 13년 치 월급을 청구하며 보고서를 냈습니다. 그 보고서가 1668년 암스테르담에서 책으로 나와, 조선을 유럽에 본격적으로 알린 첫 기록이 되었습니다.",
+     "프랑스어·독일어·영어판으로 이어지며 『하멜표류기』는 수백 년 동안 읽혔습니다."]},
+ {y:"1996",tag:"채바다 · 탐험",sub:"성산포 → 고토열도",h:"테우, 현해탄을 건너다",
+  p:["1996년 5월, 채바다는 해병대 출신 대원들과 함께 제주 전통 떼배 테우에 몸을 실었습니다. 너비 3.5m, 길이 6.5m의 원시형 떼배로 성산포를 떠나 6일 밤낮을 항해해 일본 규슈 고토열도에 닿았습니다.",
+     "고대의 뱃길을 몸으로 증명하던 이 탐험에서 그는 하멜을 만났고, 같은 해 하멜기념사업회를 세웠습니다."]},
+ {y:"2005",tag:"채바다 · 나눔",sub:"성산포 바다박물관",h:"모은 것을 나누다",
+  p:["2005년 채바다는 떼배와 해녀의 태왁 등 전통 어구 160여 점을 모아 성산포에 바다박물관을 열었습니다.",
+     "2012년 부산 국립해양박물관이 개관하자 전시 유물을 모두 무상으로 기증했습니다. 바다가 준 것을 바다의 이름으로 돌려준 셈입니다."]},
+ {y:"2017",tag:"채바다 · 위령비",sub:"신도리 도구리알 해안",h:"채바다, 위령비를 세우다",
+  p:["2017년 8월 16일, 하멜 일행이 표착한 지 꼭 364년 되는 날 신도리 도구리알 해안에 하멜일행 난파희생자 위령비가 제막됐습니다. 채바다의 제안으로 해양탐험문화연구소와 하멜기념사업회, 신도2리가 함께 세운 비입니다.",
+     "채바다는 '역사적 사실을 바로 알려야겠다'는 생각에서 위령비를 세웠다고 밝혔습니다. 성산포에서 도구리알까지 찾아와 희생자들을 기려 온 시간과, 표착지를 확인하려 애쓴 노력이 이 비에 함께 새겨져 있습니다. 이후 해마다 위령비 앞에서 추모 위령제가 열립니다."]},
+ {y:"2022",tag:"채바다 · 항해의 끝",sub:"그리고 남긴 길",h:"바다 사나이, 하늘길로",
+  p:["2022년 11월 15일, 한국하멜기념사업회 회장 채바다가 세상을 떠났습니다. 그해 8월에도 제주도와 함께 제1회 하멜 국제학술세미나를 열며 표착 370주년을 준비하던 참이었습니다.",
+     "떼배는 멈췄지만, 그가 세운 신도리 위령비는 하멜과 채바다를 잇는 자리로 남았습니다. 그가 이은 제주와 세계의 길도 함께 남아 있습니다."]},
+ {y:"오늘",tag:"우리 · 잇기",sub:"제주도에서 더 넓은 바다로",h:"다음 항해는 우리의 몫",
+  p:["하멜의 기록과 채바다의 항해는 이제 콘텐츠와 교육, 국제 교류로 이어지고 있습니다. 신도리 도구리알의 위령비와 돌고래 바다에서 시작해, 제주와 고린험, 강진과 여수가 하나의 이야기로 연결됩니다.",
+     "파도를 타며 하나로 잇는 일 — 그 다음 장은 지금 이 바다를 바라보는 우리에게 열려 있습니다."]}
+];
+
+var flowEl=document.getElementById('tlFlow');
+var ORDERED=TIMELINE.slice().sort(function(a,b){
+  var ya=parseInt(a.y,10),yb=parseInt(b.y,10);
+  if(isNaN(ya))return 1;
+  if(isNaN(yb))return -1;
+  return ya-yb;
+});
+flowEl.innerHTML=ORDERED.map(function(t,i){
+  var key=(t.tag.indexOf('채바다')===0||t.y==='오늘')?' key':'';
+  var span='';
+  if(i>0){
+    var prev=parseInt(ORDERED[i-1].y,10),cur=parseInt(t.y,10);
+    var label=(!isNaN(prev)&&!isNaN(cur))?('+'+(cur-prev)+'년'):'그리고 지금';
+    span='<span class="tl-span" aria-hidden="true">'+label+'</span>';
+  }
+  return '<li class="tl-item'+key+'">'+span+
+    '<div class="tl-when"><b>'+t.y+'</b><span>'+t.sub+'</span></div>'+
+    '<div class="tl-body"><span class="tl-tag">'+t.tag+'</span><h3>'+t.h+'</h3>'+
+    t.p.map(function(x){return '<p>'+x+'</p>';}).join('')+'</div></li>';
+}).join('');
+
+var VOYAGES={
+ hamel:{stops:[
+   ["고린험","하멜의 고향, 네덜란드 운하의 도시",0],
+   ["바타비아","지금의 자카르타, 동인도회사의 거점",0],
+   ["신도리 도구리알","1653년 태풍에 표착하다 · 하멜 위령비",1],
+   ["한양","조정으로 옮겨져 머물다",0],
+   ["강진","전라병영에서 가장 오래, 7년",0],
+   ["여수","1666년 작은 배로 탈출하다",1],
+   ["나가사키","일본을 거쳐 고향으로",0],
+   ["암스테르담","1668년 『하멜표류기』 출간",1]],
+  note:"<b>밀려온 길, 기록으로 나간 길.</b> 하멜의 항해는 우연으로 시작됐지만, 그가 남긴 기록 덕분에 조선은 유럽의 지도와 책 속으로 들어갔습니다."},
+ chae:{stops:[
+   ["성산포","채바다가 나고 자란 포구",1],
+   ["테우 출항","1996년 5월, 통나무 떼배에 오르다",0],
+   ["현해탄","6일 밤낮, 파도와 물길을 따라",1],
+   ["고토열도","일본 규슈의 섬들에 닿다",0],
+   ["제주·강진 뱃길","고대 뱃길 탐험으로 이어지다",0],
+   ["하멜과의 만남","기념사업회를 세우고 26년",1],
+   ["신도리 도구리알","2017년 하멜 위령비를 세우다",1],
+   ["고린험을 향해","제주에서 세계로, 다음 항해",1]],
+  note:"<b>스스로 떠난 길, 인연으로 이어진 길.</b> 채바다는 고대의 뱃길을 되살리다 하멜을 만났고, 역사적 사실을 확인하려 애쓴 끝에 신도리 도구리알에 위령비를 세웠습니다. 그 위령비가 두 사람을 잇고, 지금도 함께 바다로 이어집니다."}
+};
+var routeEl=document.getElementById('routeList'),noteEl=document.getElementById('voyNote');
+function selectVoy(key){
+  var v=VOYAGES[key];
+  document.querySelectorAll('.voy-tab').forEach(function(b){
+    b.setAttribute('aria-selected',b.dataset.voy===key?'true':'false');});
+  routeEl.innerHTML=v.stops.map(function(s){
+    return '<li class="stop'+(s[2]?' key':'')+'"><i></i><b>'+s[0]+'</b><span>'+s[1]+'</span></li>';}).join('');
+  noteEl.innerHTML=v.note;
+}
+document.querySelectorAll('.voy-tab').forEach(function(b){
+  b.addEventListener('click',function(){selectVoy(b.dataset.voy);});});
+selectVoy('hamel');
+
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
+</body>
+</html>
